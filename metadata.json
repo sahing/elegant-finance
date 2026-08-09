@@ -1,0 +1,6 @@
+{
+  "name": "Elegant Finance",
+  "description": "An elegant dark themed crypto and portfolio management app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
